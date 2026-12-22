@@ -1,0 +1,7 @@
+build/
+*.o
+*.exe
+students.csv
+test_students.csv
+.vscode/
+.idea/
